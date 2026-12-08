@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Local Postman metadata
+.postman/
+postman/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+#other files
+
+test.js
+tutorial.js
